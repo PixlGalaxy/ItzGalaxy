@@ -103,7 +103,7 @@ const [mainBot, ...nodeBots] = LYNX_BOTS;
 const Lynx: React.FC = () => {
   return (
     <div className="lynx-site flex min-h-screen flex-col">
-      <title>Lynx - Music for your Discord voice channels</title>
+      <title>Home · Lynx</title>
       <meta
         name="description"
         content="Lynx is a Discord music bot with a panel that opens right inside Discord: queue, AI radio, synced lyrics, saved playlists and jam across voice channels."

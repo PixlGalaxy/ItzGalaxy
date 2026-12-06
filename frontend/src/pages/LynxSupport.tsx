@@ -70,7 +70,7 @@ const channels = [
 const LynxSupport: React.FC = () => {
   return (
     <div className="lynx-site flex min-h-screen flex-col">
-      <title>Lynx - Support</title>
+      <title>Support · Lynx</title>
       <meta
         name="description"
         content="Help with the Lynx Discord music bot: common problems, where to report a bug and how to get in touch."

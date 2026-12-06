@@ -142,7 +142,7 @@ const groups: Group[] = [
 const LynxPrivacy: React.FC = () => {
   return (
     <div className="lynx-site flex min-h-screen flex-col">
-      <title>Lynx - Privacy Policy</title>
+      <title>Privacy Policy · Lynx</title>
       <meta
         name="description"
         content="What Lynx keeps about you, what it is used for, and how to switch it off or delete it."

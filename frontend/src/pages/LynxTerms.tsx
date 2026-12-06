@@ -105,7 +105,7 @@ const sections: Section[] = [
 const LynxTerms: React.FC = () => {
   return (
     <div className="lynx-site flex min-h-screen flex-col">
-      <title>Lynx - Terms of Service</title>
+      <title>Terms of Service · Lynx</title>
       <meta name="description" content="The terms that cover using the Lynx Discord music bot and its panel." />
       <LynxNav />
 
