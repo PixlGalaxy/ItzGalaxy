@@ -6,10 +6,10 @@
         "url": "https://webincloud.itzgalaxy.com/backend/api/public/durazznoapp/DurazznoApp/Main/DurazznoApp%20Online%20Installer.exe/download?inline=1&path=",
         "desc": "Durazzno App installer"
       },
-      "pixl": {
-        "type": "file",
-        "url": "https://example.com/PIXL.zip",
-        "desc": "PIXL self‑hosted build"
+      "lynx": {
+        "type": "link",
+        "url": "https://github.com/PixlGalaxy/Lynx",
+        "desc": "Lynx source, to host it yourself"
       },
       "tools": {
         "type": "dir",
@@ -42,10 +42,10 @@
         "url": "https://itzgalaxy.com/docs/api",
         "desc": "REST API docs"
       },
-      "pixlcommands": {
-        "type": "file",
-        "url": "https://itzgalaxy.com/docs/pixl-commands.pdf",
-        "desc": "PIXL command reference (PDF)"
+      "lynxcommands": {
+        "type": "link",
+        "url": "https://lynx.itzgalaxy.com",
+        "desc": "Lynx command reference"
       }
     }
   }

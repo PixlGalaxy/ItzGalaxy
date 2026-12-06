@@ -11,11 +11,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://itzgalaxy.com/pixl</loc>
-    <lastmod>2025-04-10</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://itzgalaxy.com/durazznoapp</loc>
     <lastmod>2025-04-10</lastmod>
     <priority>0.6</priority>
@@ -24,5 +19,25 @@
     <loc>https://itzgalaxy.com/terminal</loc>
     <lastmod>2025-04-10</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://lynx.itzgalaxy.com</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lynx.itzgalaxy.com/terms</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lynx.itzgalaxy.com/privacy</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lynx.itzgalaxy.com/support</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
