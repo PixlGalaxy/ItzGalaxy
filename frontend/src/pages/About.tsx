@@ -6,7 +6,7 @@ const cards = [
     icon: <LucideIcons.Bot className="w-9 h-9 text-indigo-600" strokeWidth={1.5} />,
     bg: 'bg-indigo-50',
     title: 'Discord Bots',
-    desc: 'PIXL bots bring moderation, music playback, and server management to Discord communities of any size.',
+    desc: 'Lynx brings music to any voice channel, with a panel that opens right inside Discord.',
   },
   {
     icon: <LucideIcons.AppWindow className="w-9 h-9 text-amber-500" strokeWidth={1.5} />,
@@ -83,7 +83,7 @@ const About: React.FC = () => {
             </p>
             <p className="text-gray-700 text-base md:text-lg leading-relaxed mb-6">
               ItzGalaxy is the main website where Galaxy showcases and deploys projects. Visitors can access
-              apps like Durazzno App, PIXL, and Servers, along with resources and tools developed
+              apps like Durazzno App, Lynx, and Servers, along with resources and tools developed
               and published here. A growing hub centralizing everything built on the web.
             </p>
             {/* GitHub link */}

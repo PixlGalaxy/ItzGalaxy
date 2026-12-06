@@ -68,7 +68,7 @@ const Home: React.FC = () => {
           </div>
         </section>
 
-        {/* ── PIXL Bot ────────────────────────────────────────────────── */}
+        {/* ── Lynx Bot ────────────────────────────────────────────────── */}
         <section className="relative bg-hero-dark text-white py-20 px-6 overflow-hidden">
           <div className="dot-pattern absolute inset-0 opacity-40 pointer-events-none" />
           <div className="absolute top-0 left-0 w-96 h-96 rounded-full bg-emerald-500 opacity-[0.05] blur-3xl pointer-events-none" />
@@ -77,22 +77,23 @@ const Home: React.FC = () => {
             <div className="md:w-7/12 anim-slide-left">
               <p className="text-[#00ffae] text-sm font-semibold tracking-[0.15em] uppercase mb-2">Discord Bot</p>
               <h2 className="text-3xl md:text-5xl font-extrabold mb-3 leading-tight">
-                Meet PIXL –<br />
-                <span className="text-[#00ffae]">The Ultimate Bot</span>
+                Meet LYNX –<br />
+                <span className="text-[#00ffae]">Music In Your Call</span>
               </h2>
               <div className="section-title-bar w-32 mb-5" />
               <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
-                PIXL is a multifunctional Discord bot combining powerful moderation tools with a full
-                music system via Spotify and YouTube. Kick, ban, warn, play music — all in one.
+                Lynx plays from YouTube, Spotify and Apple Music, and brings a panel that opens
+                right inside Discord: queue, AI radio, synced lyrics and your own playlists,
+                without anyone leaving the voice channel.
               </p>
-              <a href="/pixl" className="itzgalaxy-action-buttons inline-block">
-                <span>Explore PIXL Bots</span>
+              <a href="https://lynx.itzgalaxy.com" className="itzgalaxy-action-buttons inline-block">
+                <span>Explore Lynx</span>
               </a>
             </div>
             <div className="md:w-5/12 flex justify-center anim-slide-right anim-delay-1">
               <img
-                src="/Pixl/Pixl.webp"
-                alt="PIXL"
+                src="/Lynx/lynx-mark.svg"
+                alt="Lynx"
                 className="w-56 md:w-72 drop-shadow-2xl transition-transform duration-500 hover:scale-105"
               />
             </div>

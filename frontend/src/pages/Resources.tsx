@@ -2,15 +2,15 @@ import React from 'react';
 
 const resources = [
   {
-    href: '/pixl',
-    img: '/Pixl/Cyan.webp',
-    alt: 'PIXL Discord Bot',
-    label: 'PIXL Discord\nManagement Bot',
+    href: 'https://lynx.itzgalaxy.com',
+    img: '/Lynx/lynx-badge.webp',
+    alt: 'Lynx Discord Bot',
+    label: 'Lynx Discord\nMusic Bot',
     badge: 'Discord',
     badgeColor: 'bg-indigo-100 text-indigo-700',
     accentBar: 'from-indigo-400 to-cyan-400',
     cardBg: 'bg-gradient-to-b from-indigo-50 to-cyan-50',
-    external: false,
+    external: true,
   },
   {
     href: '/itzgalaxymcnetwork',
