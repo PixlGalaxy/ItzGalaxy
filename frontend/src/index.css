@@ -476,3 +476,117 @@ main + footer {
 @media (prefers-reduced-motion: reduce) {
   .itzgalaxy-action-buttons::before { display: none; }
 }
+
+/* ======================================================================= */
+/* Lynx site (lynx.itzgalaxy.com)                                          */
+/*                                                                         */
+/* These pages follow the Lynx panel's design system instead of the        */
+/* ItzGalaxy one, so the site looks like the product it describes: flat     */
+/* dark surfaces, hairline borders, rounded cards and the panel's accent.   */
+/* The tokens below are copied from web/src/index.css in the Lynx repo      */
+/* (dark theme, "sky" accent). Everything is scoped to .lynx-site, so the   */
+/* rest of itzgalaxy.com keeps its own look untouched.                     */
+/* ======================================================================= */
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent-50: var(--accent-50);
+  --color-accent-100: var(--accent-100);
+  --color-accent-200: var(--accent-200);
+  --color-accent-300: var(--accent-300);
+  --color-accent-400: var(--accent-400);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  --color-accent-700: var(--accent-700);
+  --color-accent-800: var(--accent-800);
+  --color-accent-900: var(--accent-900);
+}
+
+.lynx-site {
+  --bg: #0a0c10;
+  --surface: #11141a;
+  --surface-2: #171b23;
+  --line: #232833;
+  --fg: #e6e8ee;
+  --muted: #8a92a6;
+
+  --accent-50: #f0f9ff;
+  --accent-100: #e0f2fe;
+  --accent-200: #bae6fd;
+  --accent-300: #7dd3fc;
+  --accent-400: #38bdf8;
+  --accent-500: #0ea5e9;
+  --accent-600: #0284c7;
+  --accent-700: #0369a1;
+  --accent-800: #075985;
+  --accent-900: #0c4a6e;
+
+  background-color: var(--bg);
+  color: var(--fg);
+  color-scheme: dark;
+  font-family: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.lynx-site code,
+.lynx-site .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ItzGalaxy cuts a diagonal into the third and later sections of a page, and gives
+   the footer a gradient wedge. The Lynx pages are flat, so both are cancelled here. */
+.lynx-site section.relative + section.relative + section {
+  margin-top: 0;
+  padding-top: 0;
+  clip-path: none;
+}
+
+/* The wedge rule wins on specificity, so the flat footer is restated here rather than
+   left to utility classes. Padding goes on an inner wrapper. */
+.lynx-site section + footer,
+.lynx-site main + footer {
+  margin-top: 0;
+  padding-top: 0 !important;
+  clip-path: none;
+  background: var(--surface);
+  border-top: 1px solid var(--line) !important;
+}
+
+/* A single quiet entrance, in place of ItzGalaxy's slide-in set. */
+@keyframes lynx-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.lynx-rise {
+  animation: lynx-rise 0.5s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.lynx-d1 { animation-delay: 0.06s; }
+.lynx-d2 { animation-delay: 0.12s; }
+.lynx-d3 { animation-delay: 0.18s; }
+.lynx-d4 { animation-delay: 0.24s; }
+.lynx-d5 { animation-delay: 0.30s; }
+
+/* Sticky header, same frosted treatment the panel uses over its own background. */
+.lynx-bar {
+  background-color: color-mix(in srgb, var(--bg) 78%, transparent);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+}
+
+/* Soft accent wash behind the hero, the same hue the panel uses for its cards. */
+.lynx-hero-glow {
+  background:
+    radial-gradient(60% 50% at 50% 0%, color-mix(in srgb, var(--accent-500) 14%, transparent), transparent 70%),
+    radial-gradient(40% 40% at 85% 20%, color-mix(in srgb, var(--accent-400) 8%, transparent), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lynx-rise { animation: none; }
+}
