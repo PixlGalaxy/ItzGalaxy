@@ -50,7 +50,7 @@ export const LYNX_BOTS: LynxBot[] = [
     name: 'Lynx Node 2',
     role: 'Voice only · a third channel at the same time',
     accent: 'from-violet-400 to-purple-500',
-    invite: invite('913215822867099710', NODE_PERMISSIONS),
+    invite: invite('1579284882121687213', NODE_PERMISSIONS),
     main: false,
   },
   {
